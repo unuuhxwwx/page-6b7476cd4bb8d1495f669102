@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "43fa2676ba724964c779988d",
+  "owner": "unuuhxwwx",
+  "repo": "page-6b7476cd4bb8d1495f669102",
+  "title": "梦兰网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6b7476cd4bb8d1495f669102",
+      "a": "梦兰网络",
+      "b": "机场官网线路发布页",
+      "entity": "梦兰网络",
+      "brand": "梦兰网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a60965f2bc8f0eec4ce7c278b3af8ca1801388b96eb1f39fcdfb82d028d6df96",
+      "content": {
+        "primary_entity": "梦兰网络",
+        "keyword1": "梦兰网络",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，导入订阅后即可连接使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置梦兰网络",
+          "AI_DESCRIPTION": "，覆盖基础版、旗舰版与团队版三档套餐，适合从个人轻量使用到多设备团队协作的场景。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并配有 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、支持 20 台设备，提供 VIP 专属高带宽节点与企业定制路由。按年付可享更优惠的价格，用户可依据设备数量、流量消耗与使用场景选择合适套餐，再按客户端文档完成订阅配置。",
+          "AI_FAQ_ANSWER_1": "基础版适合个人日常浏览与轻度流媒体，每月 100GB 流量、支持 3 台设备；若需要更多流量和专线优化，可选择旗舰版。",
+          "AI_FAQ_ANSWER_2": "在套餐有效期内，设备数量按所选档位计算：基础版 3 台、旗舰版 5 台、团队版 20 台。超出时可升级套餐或减少同时在线设备。",
+          "AI_FAQ_ANSWER_3": "月付适合短期试用，年付价格更低。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用可按年支付节省费用。",
+          "AI_FAQ_ANSWER_4": "先确认设备系统，再选择对应客户端，将订阅链接导入客户端后更新节点并连接。不同客户端的导入方式可参考各自文档说明。",
+          "AI_FAQ_ANSWER_5": "旗舰版面向对延迟敏感的场景，提供 IPLC 专线游戏加速优化；团队版提供 VIP 专属高带宽节点，可按团队网络环境选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版怎么选？",
+          "AI_FAQ_QUESTION_2": "套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "如何为设备配置订阅？",
+          "AI_FAQ_QUESTION_5": "哪个套餐适合游戏或团队使用？",
+          "AI_FAQ_TITLE": "套餐常见疑问",
+          "AI_FEATURES_INTRO": "围绕设备数量、流量需求与订阅周期，快速判断适合的套餐档位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按同时在线设备数量挑选。",
+          "AI_FEATURE_TEXT_2": "流量从每月 100GB 到 1000GB 分级，按日常用量与流媒体需求选择档位。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "流量档位对比",
+          "AI_FEATURE_TITLE_3": "订阅周期选择",
+          "AI_GUIDE_INTRO": "从确认需求到导入订阅，三步完成梦兰网络的基础配置。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "梦兰网络提供基础版、旗舰版与团队版三档套餐，覆盖不同流量和同时在线设备数量需求。按年付费更划算，选择合适档位后按客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐按设备与流量分级",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "年付价格更低更省",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按同时在线设备数量和月流量需求，在基础版、旗舰版或团队版中选择合适套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统与可用客户端，查看套餐对应的设备数量限制和订阅周期。",
+          "AI_STEP_TEXT_3": "依照客户端文档将订阅链接导入对应客户端，更新节点后连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "梦兰网络套餐与设备指南"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "meijiekj.cn",
+    "host": "meijiekj.cn"
+  },
+  "file_hashes": {
+    "index.html": "9565d626bd8a3dd66d7c2986223c82ccc773fe3225fb79c8ca168b3fa66de73f",
+    "sitemap.xml": "efbc83f2dcd5ede89edd10957694424f25233b5513e970b20278b1253c1992f0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "51256281e80888b85913551e8364f44f396e6af384a13855f29e7d7cc5e9f6c3",
+    "robots.txt": "faed8ad4a7ddefe2d7938c35f22c5952c47854a9ad2343fc85e81c3178021117",
+    "a55b98aaa088d5e2d3155d1dba4ac463.txt": "81e614f3f6a1501829fb0c79f20b791337f8ce809b4831edfac7ccfd5f0b6c5d"
+  },
+  "revision": "3b65cec4b26de6c304a2adac8437cf9ef01c79043a497354cafac9538f94183e"
+}
